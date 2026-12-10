@@ -17,6 +17,7 @@
   <base href="/patient/">
 
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
   <meta name="description" content="بهیار؛ مراقبت ساده و همراه بیمار">
 
@@ -32,6 +33,7 @@
   <title>بهیار — مراقبت بیمار</title>
   <link rel="manifest" href="manifest.json">
   <style>
+    html, body { width: 100%; min-height: 100%; margin: 0; overscroll-behavior-y: none; }
     #boot-shell { position: fixed; inset: 0; z-index: 9999; display: grid; place-items: center; background: #f4f8fa; color: #1b5960; font-family: Tahoma, sans-serif; transition: opacity .2s ease; }
     .boot-card { width: min(88vw, 360px); padding: 28px; border: 1px solid #dce9e9; border-radius: 26px; background: #fff; box-shadow: 0 16px 36px rgb(22 94 89 / .09); }
     .boot-brand { display: flex; align-items: center; gap: 10px; font-weight: 700; }
@@ -57,7 +59,7 @@
     For more details:
     * https://docs.flutter.dev/platform-integration/web/initialization
   -->
-  <script src="flutter_bootstrap.js?v=4f816bc470e5" async></script>
+  <script src="flutter_bootstrap.js?v=f53948fa6eec" async></script>
   <script>
     // Keep first paint useful while Flutter initializes, then remove the
     // static skeleton as soon as the engine inserts its view.
