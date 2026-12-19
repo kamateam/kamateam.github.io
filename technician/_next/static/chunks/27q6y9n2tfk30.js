@@ -1,1 +1,0 @@
-(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,2668,e=>{"use strict";var t=e.i(43476),i=e.i(71645),s=e.i(18566);e.s(["default",0,function(){let e=(0,s.useRouter)();return(0,i.useEffect)(()=>{e.replace("/login")},[e]),(0,t.jsx)("main",{className:"min-h-dvh bg-[#f4f9fa]"})}])},18566,(e,t,i)=>{t.exports=e.r(76562)}]);
